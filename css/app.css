@@ -1,0 +1,46 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    color: #333;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+#notas {
+    width: 90%;
+    max-width: 600px;
+    height: 350px;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: border-color 0.3s ease;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#notas:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+    background-color: #fff;
+}
+
+#notas:hover {
+    transform: translateY(-5px) scale(1.03) rotate(-1deg);
+    box-shadow: 0 12px 25px rgba(52, 152, 219, 0.35);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.35s ease;
+    cursor: text;
+}
